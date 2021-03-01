@@ -1,4 +1,3 @@
-# GCP machine setup tutorial
 ## This tutorial will help you
 - setup your own machine on GCP for deep learning purposes
 - run code on it
