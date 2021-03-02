@@ -19,7 +19,7 @@ d) select this one and click launch
 
 ![image](https://user-images.githubusercontent.com/30112906/109542895-f7d4da80-7ac5-11eb-8431-4781b1ee2e52.png)
 
-e) Deployment name - name your instance so you can recognize it in the future (for example vlasta-dl-0)
+e) Deployment name - name your instance so you can recognize it in the future (for example vlasta-dl-0, this will result in a machine called vlasta-dl-0-vm)
 
 f) Framework - choose your preferred library to be pre-installed on the machine
 
@@ -55,7 +55,7 @@ a) open your cloud shell
 
 ![image](https://user-images.githubusercontent.com/30112906/109548203-a3812900-7acc-11eb-96a7-18b3e7ad3873.png)
 
-b) run the following command and authorize. Substitute PROJECT_ID for the name of the project (probably 'ceitec'), ZONE for the zone your instance is running in (for example 'us-west1-b', and INSTANCE_NAME for the name (for example 'vlasta-dl-0'). You can get all this info from the 'VM instances' tab under Computing Engine.
+b) run the following command and authorize. Substitute PROJECT_ID for the name of the project (probably 'ceitec'), ZONE for the zone your instance is running in (for example 'us-west1-b', and INSTANCE_NAME for the name (for example 'vlasta-dl-0-vm'). You can get all this info from the 'VM instances' tab under Computing Engine.
 
     gcloud compute ssh --project PROJECT_ID --zone ZONE INSTANCE_NAME -- -L 8080:localhost:8080
 
