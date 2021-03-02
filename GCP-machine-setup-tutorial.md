@@ -5,11 +5,11 @@
 
 ## 1. Machine setup
 
-a) in GCP, go to Compute Engine - VM instances 
+a) in GCP, go to [Compute Engine - VM instances](https://console.cloud.google.com/compute/instances?hl=nb&project=ceitec&instancessize=50) 
 
 ![image](https://user-images.githubusercontent.com/30112906/109552358-f4dfe700-7ad1-11eb-9814-a9706651af1d.png)
 
-b) click on create instance
+b) click on create
 
 c) go to the marketplace and search for 'deep learning VM'
 
@@ -73,7 +73,7 @@ e) bonus tip - basically the same as before - you can adjust your packages by ru
 
 ### CONSOLE - manual (suitable for personal files and quick experiments)
 
-a) you can manually upload files by selecting 'upload file' in the console menu
+a) go to your VM console (point 2.a in this tutorial). There you can manually upload files by selecting 'upload file' in the console menu
 
 ![image](https://user-images.githubusercontent.com/30112906/109549999-04a9fc00-7acf-11eb-886d-25469cd7427f.png)
 
