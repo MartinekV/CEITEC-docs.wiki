@@ -55,7 +55,7 @@ a) open your cloud shell
 
 ![image](https://user-images.githubusercontent.com/30112906/109548203-a3812900-7acc-11eb-96a7-18b3e7ad3873.png)
 
-b) run the following command and authorize. Substitute PROJECT_ID for the name of the project (probably 'ceitec'), ZONE for the zone your instance is running in (for example 'us-west1-b', and INSTANCE_NAME for the name (for example 'vlasta-dl-0-vm'). You can get all this info from the 'VM instances' tab under Computing Engine.
+b) run the following command and authorize. Substitute PROJECT_ID for the name of the project (probably 'ceitec'), ZONE for the zone your instance is running in (for example 'us-west1-b'), and INSTANCE_NAME for the name (for example 'vlasta-dl-0-vm'). You can get all this info from the 'VM instances' tab under Computing Engine.
 
     gcloud compute ssh --project PROJECT_ID --zone ZONE INSTANCE_NAME -- -L 8080:localhost:8080
 
