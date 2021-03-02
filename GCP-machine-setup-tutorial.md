@@ -25,15 +25,15 @@ f) Framework - choose your preferred library to be pre-installed on the machine
 
 g) tick the box for 'Install NVIDIA GPU driver automatically'
 
-f) Optional - if you work with jupyter notebook, tick the 'Enable access to JupyterLab'
+h) Optional - if you work with jupyter notebook, tick the 'Enable access to JupyterLab'
 
-g) Optional - adjust the CPU's, GPU's, Memory, Zone (US-based zone is OK for our computing purposes.) etc... to better suit your computing needs. When upgrading, consider the estimated price in the top right corner of the website. The price of the default config is cca 300$/month on non-stop runtime. 
+i) Optional - adjust the CPU's, GPU's, Memory, Zone (US-based zone is OK for our computing purposes.) etc... to better suit your computing needs. When upgrading, consider the estimated price in the top right corner of the website. The price of the default config is cca 300$/month on non-stop runtime. 
 
-h) Click deploy and wait for all the loaders to stop spinning (you may see some warnings but it's safe to ignore them)
+j) Click deploy and wait for all the loaders to stop spinning (you may see some warnings but it's safe to ignore them)
 
-i) go to Compute engine - VM instances. You can see your machine running. This is the place where you will be getting all your information about your instance. 
+k) go to Compute engine - VM instances. You can see your machine running. This is the place where you will be getting all your information about your instance. 
 
-### j) **!!!IMPORTANT!!!** - when you are done working with your instance, stop it to save our precious GCP credit. (For example, stop it overnight if there are no computations running, but you don't have to stop it for your coffee breaks) Start it again when you are ready to continue.
+### l) **!!!IMPORTANT!!!** - when you are done working with your instance, stop it to save our precious GCP credit. (For example, stop it overnight if there are no computations running, but you don't have to stop it for your coffee breaks) Start it again when you are ready to continue.
 
 ![image](https://user-images.githubusercontent.com/30112906/109544982-86e2f200-7ac8-11eb-99c5-b055b0fc218c.png)
 
@@ -95,7 +95,7 @@ for example, this downloads the file to the current folder:
 
 d) your file is now on the virtual machine
 
-d) reminder - don't forget to delete your unused buckets once in a while
+e) reminder - don't forget to delete your unused buckets once in a while
 
 ### JUPYTER - manual
 
