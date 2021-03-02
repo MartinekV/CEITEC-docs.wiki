@@ -9,7 +9,7 @@ a) in GCP, go to [Compute Engine - VM instances](https://console.cloud.google.co
 
 ![image](https://user-images.githubusercontent.com/30112906/109552358-f4dfe700-7ad1-11eb-9814-a9706651af1d.png)
 
-b) click on create
+b) click on create instance
 
 c) go to the marketplace and search for 'deep learning VM'
 
