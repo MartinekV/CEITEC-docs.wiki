@@ -77,7 +77,7 @@ a) go to your VM console (point 2.a in this tutorial). There you can manually up
 
 ![image](https://user-images.githubusercontent.com/30112906/109549999-04a9fc00-7acf-11eb-886d-25469cd7427f.png)
 
-b) try it with this [image](https://bit.ly/3bKuBfW) and run 'ls' command to see it uploaded on your machine. 
+b) try it with any file and run 'ls' command to see it uploaded on your machine. 
 
 ### CONSOLE - GCP bucket (suitable for shared data among multiple people and long-term data)
 
