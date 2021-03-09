@@ -45,8 +45,8 @@ k) go to Compute engine - VM instances. You can see your machine running. This i
 ## 2. Running code
 
 Once you are in the console or notebook update to the 2.2.7 version of fastai:
-    - console: `pip install fastai==2.2.7`
-    - notebook: `!pip install fastai==2.2.7`
+* console: `pip install fastai==2.2.7`
+* notebook: `!pip install fastai==2.2.7`
 
 If, in the future, you run into problems that might be caused by versions of packages you can compare your `!pip freeze` output with the original [vm-requirements.txt](https://github.com/MartinekV/CEITEC-docs/blob/master/vm-requirements.txt).
 (we can also check if the packages on the VM from the Marketplace has changed for newly created VMs)
