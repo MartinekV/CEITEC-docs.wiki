@@ -21,7 +21,8 @@ d) select this one and click launch
 
 e) Deployment name - name your instance so you can recognize it in the future (for example vlasta-dl-0, this will result in a machine called vlasta-dl-0-vm)
 
-f) Framework - choose your preferred library to be pre-installed on the machine
+f) Framework - choose your preferred library to be pre-installed on the machine. To keep our machines unified we will use the "PyTorch 1.7 + fast.ai 2.1 (CUDA 11.0)" option.
+![PyTorch 1.7 + fast.ai 2.1 (CUDA 11.0)](https://i.imgur.com/ShY07mF.png)
 
 g) tick the box for 'Install NVIDIA GPU driver automatically'
 
