@@ -29,6 +29,10 @@ g) tick the box for 'Install NVIDIA GPU driver automatically'
 h) Optional - if you work with jupyter notebook, tick the 'Enable access to JupyterLab'
 
 i) Optional - adjust the CPU's, GPU's, Memory, Zone (US-based zone is OK for our computing purposes.) etc... to better suit your computing needs. When upgrading, consider the estimated price in the top right corner of the website. The price of the default config is cca 300$/month on non-stop runtime. 
+- TODO We will all use the same GPU type, which one? 
+  Tesla K80 ($295.20 per month, $0.404 per hour), 
+  Tesla P100 ($811.31 per month, $1.111 per hour), 
+  Tesla V100 ($1332.53 per month, $1.825 per hour)
 
 j) Click deploy and wait for all the loaders to stop spinning (you may see some warnings but it's safe to ignore them)
 
