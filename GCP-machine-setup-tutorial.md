@@ -44,6 +44,10 @@ k) go to Compute engine - VM instances. You can see your machine running. This i
 
 ## 2. Running code
 
+Once you are in the console or notebook install the 2.2.7 version of fastai.
+console: `pip install fastai==2.2.7`
+notebook: `**!**pip install fastai==2.2.7`
+
 ### CONSOLE
 
 a) in the VM instances tab, click on SSH connect
