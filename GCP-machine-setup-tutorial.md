@@ -126,7 +126,7 @@ for example, this downloads the file to the current folder:
     gsutil cp gs://vlasta-bucket/data.csv .
 
 ## 4. Command-line interface
-If you want to manipulate VM from your command-line interface using aliases/macros instead of going through the browser start-up and connect every time, have a look at Peter's guide: https://docs.google.com/document/d/1X-RrR6GbF6iDQanav3PGx2SBtSSJGUiSNUVpQhodRa8/edit?usp=sharing
+If you want to manipulate VM from your command-line interface using aliases/macros instead of going through the browser start-up and connect every time, have a look at [ Peter's guide](https://docs.google.com/document/d/1X-RrR6GbF6iDQanav3PGx2SBtSSJGUiSNUVpQhodRa8/edit?usp=sharing)
 
 ## 5. Fun facts
 - our current project limit on number of GPU's running is 360. This number can be increased if we decide to become a bitcoin farm.
