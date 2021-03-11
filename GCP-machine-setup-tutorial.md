@@ -29,10 +29,6 @@ g) tick the box for 'Install NVIDIA GPU driver automatically'
 h) Optional - if you work with jupyter notebook, tick the 'Enable access to JupyterLab'
 
 i) Optional - adjust the CPU's, GPU's, Memory, Zone (US-based zone is OK for our computing purposes.) etc... to better suit your computing needs. When upgrading, consider the estimated price in the top right corner of the website. The price of the default config is cca 300$/month on non-stop runtime. 
-- TODO We will all use the same GPU type, which one? 
-  Tesla K80 ($295.20 per month, $0.404 per hour), 
-  Tesla P100 ($811.31 per month, $1.111 per hour), 
-  Tesla V100 ($1332.53 per month, $1.825 per hour)
 
 j) Click deploy and wait for all the loaders to stop spinning (you may see some warnings but it's safe to ignore them)
 
@@ -129,7 +125,10 @@ for example, this downloads the file to the current folder:
 
     gsutil cp gs://vlasta-bucket/data.csv .
 
-## 4. Fun facts
+## 4. Command-line interface
+If you want to manipulate VM from your command-line interface using aliases/macros instead of going through the browser start-up and connect every time, have a look at Peter's guide: https://docs.google.com/document/d/1X-RrR6GbF6iDQanav3PGx2SBtSSJGUiSNUVpQhodRa8/edit?usp=sharing
+
+## 5. Fun facts
 - our current project limit on number of GPU's running is 360. This number can be increased if we decide to become a bitcoin farm.
 - the AI platform in GCP enables to create jupyter notebook machine in a few clicks. This service offers less customizability but can be suitable for quickly creating new machines and running jupyter notebooks.
 - if you like watching loaders, you'll love GCP!
@@ -137,4 +136,7 @@ for example, this downloads the file to the current folder:
 ## TODO's
 - how much do we pay for a stopped machine?
 - is the chosen image (Deep learning VM from the marketplace for 300$/month) financially sustainable for the whole team?
-
+- We will all use the same GPU type, which one? 
+  Tesla K80 ($295.20 per month, $0.404 per hour), 
+  Tesla P100 ($811.31 per month, $1.111 per hour), 
+  Tesla V100 ($1332.53 per month, $1.825 per hour)
